@@ -64,7 +64,7 @@ final class UsageStore: ObservableObject {
         do {
             try SharedStore.save(snapshot)
         } catch {
-            NSLog("AI Usage: could not save snapshot: \(error)")
+            NSLog("AI Usage Tracker: could not save snapshot: \(error)")
         }
         WidgetCenter.shared.reloadAllTimelines()
     }
@@ -73,7 +73,7 @@ final class UsageStore: ObservableObject {
         do {
             if enabled { try SMAppService.mainApp.register() } else { try SMAppService.mainApp.unregister() }
         } catch {
-            NSLog("AI Usage: launch at login change failed: \(error)")
+            NSLog("AI Usage Tracker: launch at login change failed: \(error)")
         }
         launchAtLogin = SMAppService.mainApp.status == .enabled
     }

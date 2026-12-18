@@ -1,4 +1,4 @@
-# AI Usage widget
+# AI Usage Tracker
 
 A macOS desktop widget, plus a menu bar app, that shows how much of your **Claude** and **ChatGPT** subscription limits you have left and when each one resets.
 
@@ -17,7 +17,7 @@ Needs Xcode (or its Command Line Tools) and an **Apple Development** signing cer
 ./build.sh install     # builds, signs, copies to /Applications and launches
 ```
 
-Then right-click the desktop → **Edit Widgets** → search **AI Usage** → drag the small, medium or large size onto the desktop. Use the gauge icon in the menu bar for details, to refresh now, and to turn on **Open at login** (the widget only updates while the app is running).
+Then right-click the desktop → **Edit Widgets** → search **AI Usage Tracker** → drag the small, medium or large size onto the desktop. Use the gauge icon in the menu bar for details, to refresh now, and to turn on **Open at login** (the widget only updates while the app is running).
 
 Build notes, all handled by `build.sh`:
 - The widget is linked with the `_NSExtensionMain` entry point, as Xcode does for app extensions. Without it the widget starts and immediately exits, so it never appears in the gallery.

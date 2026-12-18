@@ -64,12 +64,12 @@ struct MenuContent: View {
             ))
             .font(.callout)
 
-            Text("Add the widget: right-click the desktop → Edit Widgets → search “AI Usage”.")
+            Text("Add the widget: right-click the desktop → Edit Widgets → search “AI Usage Tracker”.")
                 .font(.caption)
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
 
-            Button("Quit AI Usage") { NSApplication.shared.terminate(nil) }
+            Button("Quit AI Usage Tracker") { NSApplication.shared.terminate(nil) }
                 .keyboardShortcut("q")
         }
         .padding(16)

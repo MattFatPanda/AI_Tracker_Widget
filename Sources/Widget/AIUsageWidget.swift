@@ -39,7 +39,7 @@ struct UsageWidgetView: View {
             } else {
                 VStack(spacing: 6) {
                     Image(systemName: "gauge.with.dots.needle.33percent").font(.title2)
-                    Text("Open the AI Usage app to start tracking.")
+                    Text("Open the AI Usage Tracker app to start tracking.")
                         .font(.caption)
                         .multilineTextAlignment(.center)
                         .foregroundStyle(.secondary)
@@ -114,7 +114,7 @@ struct AIUsageWidget: Widget {
         StaticConfiguration(kind: "AIUsageWidget", provider: UsageTimelineProvider()) { entry in
             UsageWidgetView(entry: entry)
         }
-        .configurationDisplayName("AI Usage")
+        .configurationDisplayName("AI Usage Tracker")
         .description("How much of your Claude and ChatGPT limits you have left.")
         .supportedFamilies([.systemSmall, .systemMedium, .systemLarge])
     }
